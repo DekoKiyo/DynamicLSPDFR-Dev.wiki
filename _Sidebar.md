@@ -4,7 +4,10 @@
 - [他プラグインとの互換性]()
 - [前提環境条件]()
 - [推奨導入プラグイン&Mod]()
-- [クレジット]()<br/>
+- [クレジット]()
+<br/>
+<br/>
+
 [English](https://github.com/Dekokiyo/DynamicLSPDFR/wiki/English)
 - [Callouts]()
 - [Features]()
