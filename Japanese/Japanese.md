@@ -13,4 +13,4 @@ Dynamic LSPDFRは複数の機能とコールアウトをLSPDFRに追加します
 |  0.0.0.1   | 2023/02/16 |          0.4.9           | [Download](https://github.com/Dekokiyo/DynamicLSPDFR/releases/download/0.0.0.1/DynamicLSPDFR.zip) |
 
 ## 前提として必要なファイル
-[前提環境条件]()を御覧ください。
+[前提環境条件](https://github.com/Dekokiyo/DynamicLSPDFR/wiki/PrerequisitesJP)を御覧ください。

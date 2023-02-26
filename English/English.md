@@ -13,4 +13,4 @@ We're still in early development, but we'll be adding more callouts and features
 | 0.0.0.1 |  2023/02/16  |            0.4.9            | [Download](https://github.com/Dekokiyo/DynamicLSPDFR/releases/download/0.0.0.1/DynamicLSPDFR.zip) |
 
 ## Dependencies Files
-Please check [Prerequisites]()
+Please check [Prerequisites](https://github.com/Dekokiyo/DynamicLSPDFR/wiki/PrerequisitesEN)
