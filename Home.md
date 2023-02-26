@@ -1,4 +1,4 @@
 # Welcome to Dynamic LSPDFR Wiki!
 ## Language
-[日本語 - Japanese](./Japanese/Japanese.md)
-[English - 英語](./English/English.md)
+[日本語 - Japanese](https://github.com/Dekokiyo/DynamicLSPDFR/wiki/Japanese)
+[English - 英語](https://github.com/Dekokiyo/DynamicLSPDFR/wiki/English)
