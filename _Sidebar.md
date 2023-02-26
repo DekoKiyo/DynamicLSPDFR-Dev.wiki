@@ -5,7 +5,6 @@
 - [前提環境条件]()
 - [推奨導入プラグイン&Mod]()
 - [クレジット]()
-<br/>
 
 [English](https://github.com/Dekokiyo/DynamicLSPDFR/wiki/English)
 - [Callouts]()
