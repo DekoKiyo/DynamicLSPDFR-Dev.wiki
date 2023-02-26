@@ -1,1 +1,2 @@
-- a
+- [日本語](https://github.com/Dekokiyo/DynamicLSPDFR/wiki/Japanese)
+- [English](https://github.com/Dekokiyo/DynamicLSPDFR/wiki/English)
