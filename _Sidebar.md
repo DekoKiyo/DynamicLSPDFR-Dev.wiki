@@ -6,7 +6,6 @@
 - [推奨導入プラグイン&Mod]()
 - [クレジット]()
 <br/>
-<br/>
 
 [English](https://github.com/Dekokiyo/DynamicLSPDFR/wiki/English)
 - [Callouts]()
