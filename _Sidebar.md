@@ -1,3 +1,6 @@
+[Home](https://github.com/Dekokiyo/DynamicLSPDFR/wiki)
+<br>
+
 [日本語](https://github.com/Dekokiyo/DynamicLSPDFR/wiki/Japanese)
 - [コールアウト](https://github.com/Dekokiyo/DynamicLSPDFR/wiki/CalloutsJP)
 - [機能](https://github.com/Dekokiyo/DynamicLSPDFR/wiki/FeaturesJP)
