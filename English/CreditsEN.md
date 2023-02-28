@@ -5,6 +5,10 @@ DekoKiyo
 - [GitHub](https://github.com/Dekokiyo)
 - [Discord Server](https://discord.gg/ZxJbeR9Agg)
 
+## Translator
+shqrk18 - Turkish
+- Discord: shqrk18#5024
+
 ## Reference for mod development
 - [United Callouts](https://github.com/sEbi3/UnitedCallouts)
 - [Force A Callouts](https://github.com/HazyTube/ForceACallout)

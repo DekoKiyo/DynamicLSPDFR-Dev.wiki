@@ -7,6 +7,7 @@
 - [他プラグインとの互換性](https://github.com/Dekokiyo/DynamicLSPDFR/wiki/CompatibilityJP)
 - [前提環境条件](https://github.com/Dekokiyo/DynamicLSPDFR/wiki/PrerequisitesJP)
 - [推奨導入プラグイン&Mod](https://github.com/Dekokiyo/DynamicLSPDFR/wiki/RecommendJP)
+- [コンソールコマンド](https://github.com/Dekokiyo/DynamicLSPDFR/wiki/ConsoleCommandsJP)
 - [クレジット](https://github.com/Dekokiyo/DynamicLSPDFR/wiki/CreditsJP)
 
 [English](https://github.com/Dekokiyo/DynamicLSPDFR/wiki/English)
@@ -15,4 +16,5 @@
 - [Compatibility of Other Plugins](https://github.com/Dekokiyo/DynamicLSPDFR/wiki/CompatibilityEN)
 - [Prerequisites](https://github.com/Dekokiyo/DynamicLSPDFR/wiki/PrerequisitesEN)
 - [Recommended Plugin & Mod](https://github.com/Dekokiyo/DynamicLSPDFR/wiki/RecommendEN)
+- [Console Commands](https://github.com/Dekokiyo/DynamicLSPDFR/wiki/ConsoleCommandsEN)
 - [Credits](https://github.com/Dekokiyo/DynamicLSPDFR/wiki/CreditsEN)
