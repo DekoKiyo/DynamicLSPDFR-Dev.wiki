@@ -9,6 +9,14 @@ DekoKiyo
 shqrk18 - Turkish
 - Discord: shqrk18#5024
 
+Wigleg - Czech
+ - [YouTube](https://www.youtube.com/@Wigleg)
+
+X4vBond Officiel - French
+- [YouTube](https://www.youtube.com/@X4vBondOfficiel)
+
+cristian304 - Italian
+
 ## Reference for mod development
 - [United Callouts](https://github.com/sEbi3/UnitedCallouts)
 - [Force A Callouts](https://github.com/HazyTube/ForceACallout)
