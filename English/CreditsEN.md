@@ -6,6 +6,8 @@ DekoKiyo
 - [Discord Server](https://discord.gg/ZxJbeR9Agg)
 
 ## Translator
+DekoKiyo - Japanese & English
+
 shqrk18 - Turkish
 - Discord: shqrk18#5024
 
