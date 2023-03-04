@@ -17,6 +17,8 @@ X4vBond Officiel - French
 
 cristian304 - Italian
 
+sponge - Chinese Simplified
+
 ## Reference for mod development
 - [United Callouts](https://github.com/sEbi3/UnitedCallouts)
 - [Force A Callouts](https://github.com/HazyTube/ForceACallout)

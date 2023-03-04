@@ -17,6 +17,8 @@ X4vBond Officiel - フランス語
 
 cristian304 - イタリア語
 
+sponge - 中国語(簡体)
+
 ## Mod開発の参考にしたプラグイン
 - [United Callouts](https://github.com/sEbi3/UnitedCallouts)
 - [Force A Callouts](https://github.com/HazyTube/ForceACallout)
