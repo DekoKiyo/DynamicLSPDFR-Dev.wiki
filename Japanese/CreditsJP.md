@@ -18,6 +18,8 @@ X4vBond Officiel - フランス語
 - [YouTube](https://www.youtube.com/@X4vBondOfficiel)
 
 cristian304 - イタリア語
+- [GTA5-Mods](https://www.gta5-mods.com/users/cristian304)
+- [LCPDFR.com](https://www.lcpdfr.com/profile/342902-cristian304/)
 
 sponge - 中国語(簡体)
 

@@ -18,6 +18,8 @@ X4vBond Officiel - French
 - [YouTube](https://www.youtube.com/@X4vBondOfficiel)
 
 cristian304 - Italian
+- [GTA5-Mods](https://www.gta5-mods.com/users/cristian304)
+- [LCPDFR.com](https://www.lcpdfr.com/profile/342902-cristian304/)
 
 sponge - Chinese Simplified
 
