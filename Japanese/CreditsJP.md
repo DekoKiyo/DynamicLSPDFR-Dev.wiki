@@ -23,6 +23,9 @@ cristian304 - イタリア語
 
 fil-skinner - イタリア語
 
+XibblE - デンマーク語
+- [LCPDFR.com](https://www.lcpdfr.com/profile/473102-officer-jared/)
+
 sponge - 中国語(簡体)
 - Discord: sponge#2957
 
