@@ -23,6 +23,9 @@ cristian304 - Italian
 
 fil-skinner - Italian
 
+XibblE - Danish
+- [LCPDFR.com](https://www.lcpdfr.com/profile/473102-officer-jared/)
+
 sponge - Chinese Simplified
 - Discord: sponge#2957
 
