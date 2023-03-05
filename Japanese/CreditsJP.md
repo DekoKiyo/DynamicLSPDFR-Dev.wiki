@@ -21,7 +21,10 @@ cristian304 - イタリア語
 - [GTA5-Mods](https://www.gta5-mods.com/users/cristian304)
 - [LCPDFR.com](https://www.lcpdfr.com/profile/342902-cristian304/)
 
+fil-skinner - イタリア語
+
 sponge - 中国語(簡体)
+- Discord: sponge#2957
 
 ## Mod開発の参考にしたプラグイン
 - [United Callouts](https://github.com/sEbi3/UnitedCallouts)

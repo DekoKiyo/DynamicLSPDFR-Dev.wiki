@@ -21,7 +21,10 @@ cristian304 - Italian
 - [GTA5-Mods](https://www.gta5-mods.com/users/cristian304)
 - [LCPDFR.com](https://www.lcpdfr.com/profile/342902-cristian304/)
 
+fil-skinner - Italian
+
 sponge - Chinese Simplified
+- Discord: sponge#2957
 
 ## Reference for mod development
 - [United Callouts](https://github.com/sEbi3/UnitedCallouts)
